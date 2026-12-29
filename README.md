@@ -1,34 +1,35 @@
-<p align="center"><img src="images/nox.gif" width="110" alt="Nox salue, réfléchit et bondit"></p>
-
 <h1 align="center">Repère</h1>
 <p align="center"><strong>Qu’est-ce que je sais encore refaire deux jours après une correction ?</strong></p>
-<p align="center">Bureau de révision pour Windows · Prototype 0.1 · Fonctionnement local</p>
+<p align="center">Bureau personnel pour Windows · Version 0.5.0 · IA locale</p>
 
-![Exercice sur les sommes et indice de Nox dans Repère](images/indice.png)
+J’ai créé Repère pour réunir mes révisions, mes documents et mes projets de programmation. Nox, le compagnon du bureau, peut donner un indice, transformer un document en carte de révision ou proposer une modification de code.
+
+## Programmer avec Nox
+
+![Un projet JavaScript de démonstration ouvert dans l’atelier Code](images/atelier.png)
+
+Un dossier, un éditeur et une conversation sur le même écran. Je sélectionne une fonction, j’ajoute son fichier de tests avec **@** et je demande à Nox de préparer un changement. Je peux comparer chaque proposition avec l’original, l’accepter ou la refuser avant d’enregistrer.
+
+- Éditeur Monaco, recherche dans le projet, diagnostics et vue scindée
+- Questions, plans, revue de code et modifications sur plusieurs fichiers
+- Suggestions au curseur, historique des changements et restauration pendant la session
+- Terminal PowerShell, comparaison Git et commits locaux
+- Règles et discussions mémorisables séparément pour chaque projet
 
 ## De la copie au rappel
 
-J’ai construit Repère pour garder ensemble l’énoncé, le brouillon et le moment précis où une aide a été nécessaire. Pour l’exercice sur les sommes, le premier indice invite à vérifier le dernier rang impair. On peut ensuite masquer l’aide et refaire le calcul.
+![Nox propose un indice sur les sommes dans un exercice de démonstration](images/tuteur.png)
 
-Deux jours plus tard, le logiciel propose une variante sans montrer le corrigé précédent. Une réponse juste après un indice reste classée « avec aide » et revient le lendemain.
+Sur une somme, Nox peut demander quel est le dernier entier impair à prendre en compte. Je masque l’aide, puis je refais le calcul. Deux jours plus tard, Repère me propose une variante sans afficher la correction précédente. Une réponse juste après un indice reste classée « avec aide ».
 
-![Variante à froid avec la copie précédente masquée](images/rappels.png)
+La bibliothèque regroupe PDF, images, vidéos et notes Markdown. Je peux en tirer des cartes de révision, retrouver les notions liées dans le graphe de mémoire et choisir les notes que Nox utilise dans le chat.
 
-## Nox, le compagnon de bureau
+## Observer les marchés
 
-Nox se pose au bord de la copie ou du graphique. Il suit le pointeur du regard, lève la patte et réagit à la saisie. On peut le déplacer, le réduire avec **Échap** et le rappeler avec **Alt + J**. Les animations sont facultatives.
+Le graphique de Repère affiche les bougies publiques de Coinbase pour BTC-USD et ETH-USD. Des panneaux permettent d’examiner la profondeur, le spread et les ordres agrégés par prix. Les contrats ES et NQ disposent d’un mode de simulation. Repère ne passe aucun ordre.
 
-## Six espaces, une seule fenêtre
+## Construction
 
-L’accueil affiche les résultats personnels. Maths et Rappels portent le parcours de révision. Chat conserve les échanges saisis manuellement. Code présente un exemple de modification. Marchés calcule des statistiques sur une série simulée et permet de tenir un journal.
+Electron, JavaScript et SQLite pour le bureau, Monaco et xterm.js pour l’éditeur, PDF.js et Windows OCR pour les documents. Le modèle Qwen3 4B tourne localement avec Ollama.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/sombre.png">
-  <img src="images/marches.png" alt="Analyse de 90 bougies synthétiques par Repère">
-</picture>
-
-## Sous le capot
-
-Electron, JavaScript, SQLite, PDF.js et SVG animé. Les tests vérifient notamment la persistance après redémarrage, la validation unique d’un rappel et la restauration des sauvegardes.
-
-Cette vitrine présente des captures de la version Windows avec des données de démonstration. Les sources restent privées. Le prototype fonctionne avec des indices préparés, sans connexion à une IA distante ni à un courtier.
+Cette vitrine utilise un projet fictif et un exercice de démonstration. Les sources de l’application restent privées.
